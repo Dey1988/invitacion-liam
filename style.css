@@ -1,0 +1,254 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    /* Fondo degradado radial que emula los tonos pastel azul, morado y crema del video */
+    background: radial-gradient(circle at center, #f4f9fd 0%, #e3f0fc 40%, #cbe0f7 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+/* Contenedor tipo historia/tarjeta móvil */
+.card-container {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    width: 100%;
+    max-width: 440px;
+    border-radius: 35px;
+    padding: 40px 25px;
+    box-shadow: 0 20px 45px rgba(147, 184, 219, 0.25);
+    text-align: center;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Toque decorativo sutil simulando nubes de fondo */
+.card-container::before {
+    content: "";
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    width: 150px;
+    height: 150px;
+    background: rgba(223, 239, 255, 0.5);
+    border-radius: 50%;
+    filter: blur(20px);
+    z-index: 0;
+}
+
+.hero-section, .details-section, .footer-section {
+    position: relative;
+    z-index: 1;
+}
+
+/* Sección Título */
+.hero-section {
+    margin-bottom: 15px;
+}
+
+.main-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4.2rem;
+    color: #3b7bb9;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    text-shadow: 1px 2px 4px rgba(255, 255, 255, 0.9);
+}
+
+.subtitle {
+    font-size: 0.8rem;
+    color: #5d7e9e;
+    letter-spacing: 2px;
+    font-weight: 700;
+    line-height: 1.5;
+    padding: 0 10px;
+}
+
+.baby-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 5.5rem;
+    color: #4a90e2;
+    margin-top: -10px;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 5px rgba(162, 203, 245, 0.3);
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #4a90e2, transparent);
+    margin: 15px 0 25px 0;
+}
+
+/* Detalles del evento */
+.details-section h3 {
+    font-size: 0.95rem;
+    color: #4a82b8;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.date-badge {
+    background-color: #ffffff;
+    border-radius: 22px;
+    padding: 12px 25px;
+    display: inline-block;
+    box-shadow: 0 6px 18px rgba(166, 196, 225, 0.15);
+    margin-bottom: 15px;
+    border: 1px solid #e3f0fc;
+}
+
+.month {
+    display: block;
+    font-weight: 700;
+    color: #4a90e2;
+    letter-spacing: 5px;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #f0f6fd;
+    padding-bottom: 6px;
+    margin-bottom: 6px;
+}
+
+.day {
+    font-size: 1.05rem;
+    color: #555;
+}
+
+.day strong {
+    font-size: 1.7rem;
+    color: #3b7bb9;
+    vertical-align: middle;
+}
+
+.time {
+    display: block;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 4px;
+    font-weight: 600;
+}
+
+/* Estilos para el Contador Regresivo */
+.countdown-container {
+    margin: 15px auto 25px auto;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 18px;
+    border: 1px dashed #aecdf0;
+    max-width: 320px;
+}
+
+.countdown-title {
+    font-size: 0.8rem;
+    color: #6b89a6;
+    font-weight: 700;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.time-box {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 6px;
+    min-width: 62px;
+    box-shadow: 0 4px 10px rgba(181, 210, 238, 0.2);
+    border: 1px solid #e8f2fc;
+}
+
+.time-box span {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #3b7bb9;
+}
+
+.time-box small {
+    display: block;
+    font-size: 0.65rem;
+    color: #888;
+    text-transform: uppercase;
+    margin-top: 1px;
+    font-weight: 600;
+}
+
+/* Ubicación */
+.location-box {
+    margin-bottom: 25px;
+    background: rgba(244, 249, 253, 0.7);
+    padding: 15px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.9);
+}
+
+.icon-location {
+    font-size: 1.6rem;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.address {
+    font-size: 0.9rem;
+    color: #445970;
+    line-height: 1.6;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Botón de Acción RSVP */
+.rsvp-box p {
+    font-size: 0.8rem;
+    color: #728499;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 15px rgba(74, 144, 226, 0.35);
+    letter-spacing: 0.5px;
+}
+
+.btn-whatsapp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(74, 144, 226, 0.45);
+}
+
+/* Cierre */
+.footer-section {
+    margin-top: 25px;
+}
+
+.farewell {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.8rem;
+    color: #3b7bb9;
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+}
